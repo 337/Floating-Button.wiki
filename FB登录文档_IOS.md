@@ -1,15 +1,15 @@
 
 
-#FBloginSDK v2.2 接入
-本文分两部分，前半部分为IOS，后半部分andoird ，附录列出了fb sdk 官方文档地址
+#FBloginSDK v2.2 接入_IOS
+
+本文档的目的在于辅助Cp方技术人员一步步完成fblogin接入。
+附录列出了fb sdk 官方地址
 
 ####提纲
 
 * FacebookSDK
 * 登录
 * 附录
-
-##IOS
 
 	
 ####接入步骤：
