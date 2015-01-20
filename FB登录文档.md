@@ -1,11 +1,16 @@
 
 
-##FBloginSDK v2.2 接入 
+#FBloginSDK v2.2 接入
+本文分两部分，前半部分为IOS，后半部分andoird ，附录列出了fb sdk 官方文档地址
 
-###IOS
+####提纲
 
-	获得Facebook SDK for iOS
-	开始Facebook SDK for iOS
+* FacebookSDK
+* 登录
+* 附录
+
+##IOS
+
 	
 ####接入步骤：
 配置环境 
@@ -68,8 +73,7 @@ SDK已经加入到工程，在实现文件的头部加入如下代码来引用Fa
 
 第六步：下载fb login示例代码，运行示例
 
-
-第七步：复制粘贴
+第七步：开始编码，复制粘贴
 
 第八步：运行代码，发现问题
 
@@ -84,7 +88,7 @@ SDK已经加入到工程，在实现文件的头部加入如下代码来引用Fa
 
 	那岂不 知其然不知其所以然？！
 	
-	接入fb登录后，你查看这份文章的目的，就达到了，任务也完成了。
+	接入fb登录后，你查看这份文章的目的达到，任务完成。
 	如果有兴趣也有时间，可以把示例工程另存为一个小的测试工程。
 	在这个测试工程这里改改，那里改改，看看会发生生么，参考fb官方文档，那里介绍了原理。
 	
@@ -92,7 +96,7 @@ SDK已经加入到工程，在实现文件的头部加入如下代码来引用Fa
 	作为合作伙伴，我们觉得，应该让一切简单明了，没有必要在文档里故作高深，那样只会浪费大家的时间。
 	行文仓促，我们会不断改进。
 
-####`请先运行demo，参考demo里的代码`
+
 ###下载fblogin示例代码
 		git clone https://github.com/facebookarchive/ios-howtos
 		
@@ -160,19 +164,10 @@ login按钮外观
 参见示例代码
 
 
-
-
-
-
-
-
-
-#####附：官方文档地址
-	  安卓
+#####附：[FacebookSDK for IOS 官方文档](https://developers.facebook.com/docs/facebook-login/ios/v2.2?locale=zh_TW)
 	  
-	  IOS 
-	https://developers.facebook.com/docs/facebook-login/ios/v2.2?locale=zh_TW
-
+	   
+	
 
             
             
